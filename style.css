@@ -1,0 +1,46 @@
+button{
+ cursor: pointer;
+ font-family: "Open Sans";
+}
+
+
+.btn{
+    background-color: #070C96;
+    border-radius: 5px;
+    border-color: transparent;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.3);
+    width: 300px;
+    height: 50px;
+    font-family: "Inter";
+    font-size: 20px;
+    font-weight: 70px;
+    color: #F0F0F2;
+    align-items: center;
+}
+
+.btn-menor{
+    background-color: #070C96;
+    border-radius: 5px;
+    border-color: transparent;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.3);
+    width: 100px;
+    height: 50px;
+    font-family: "Inter";
+    font-size: 20px;
+    font-weight: 70px;
+    color: #F0F0F2;
+    align-items: center;
+}
+.btn-delete{
+    background-color: #070C96;
+    border-radius: 20px;
+    border-color: transparent;
+    box-shadow:0 4px 6px rgba(0, 0, 0, 0.3);
+    width: 200px;
+    height: 50px;
+    font-family: "Open Sans";
+    font-size: 20px;
+    font-weight: 70px;
+    color: #F0F0F2;
+    align-items: center;
+}
